@@ -41,3 +41,21 @@ body{
     color: white;
  
 }
+
+@media (max-width:600px){
+    #view-container{
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        width: fit-content;
+        margin: 20px;
+    }
+
+    #view-container>div>h1{
+        font-size: larger;
+        padding: 10px;
+    }
+
+    #view-container>div{
+        height: fit-content;
+    }
+}
