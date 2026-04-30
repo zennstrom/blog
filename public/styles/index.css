@@ -108,14 +108,18 @@ body{
     display: none;
   }
   .navigation{
+    padding-left: 5px ;
     width: auto;
+    
     display: flex;
     justify-content: space-between;
    
   }
-  .navigation a{
+  .navigation>a{
     text-align: center;
     font-size: medium;
+    height: fit-content;
+    
   }
   .navigation>a>button{
     width: 80px;
